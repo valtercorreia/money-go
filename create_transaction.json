@@ -1,0 +1,7 @@
+{
+	"amount":100,
+        "description": "Grocery",
+        "paid_by": "John Doe",
+	"paid_split": 50,
+        "paid_date": "2026-12-01T14:30:00Z"
+}
